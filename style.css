@@ -1,0 +1,41 @@
+#num1{
+    border: 2px solid blue;
+    padding: 10px;
+    background-color: rgb(165, 255, 255);
+    margin: 5px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(190, 129, 247);
+}
+#num2{
+    border: 2px solid blue;
+    padding: 10px;
+    background-color: rgb(170, 239, 240);
+    margin: 5px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: blueviolet;
+}
+#num3{
+    border: 2px solid blue;
+    padding: 10px;
+    background-color: rgb(125, 227, 227);
+    margin: 5px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(173, 97, 244);
+}
+#btn1{
+    border: 2px solid blue ;
+    padding: 10px;
+    background-color: rgb(120, 218, 248);
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#display{
+font-size: 20px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: rgb(51, 51, 247);
+font-weight: lighter;
+margin-bottom: 5px;
+}
